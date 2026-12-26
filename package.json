@@ -1,0 +1,35 @@
+{
+  "name": "@any1tan/sav-dta-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency local SPSS SAV and Stata DTA codebooks, bounded previews, wave diffs, and MCP server.",
+  "mcpName": "io.github.any1tan/sav-dta-mcp",
+  "license": "MIT",
+  "homepage": "https://apps.apple.com/us/app/stattabledesk/id6841832475?mt=12",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "sav-dta": "./bin/sav-dta.mjs",
+    "sav-dta-mcp": "./bin/sav-dta-mcp.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "files": [
+    "bin/*.mjs",
+    "src/*.mjs",
+    "samples/*",
+    "server.json",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/any1tan/sav-dta-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/any1tan/sav-dta-mcp-server/issues"
+  }
+}

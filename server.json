@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.any1tan/sav-dta-mcp",
+  "description": "Inspect local SPSS and Stata survey codebooks with bounded, privacy-aware previews.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apps.apple.com/us/app/stattabledesk/id6841832475?mt=12",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@any1tan/sav-dta-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "MCP_WORKSPACE_ROOT",
+          "description": "Absolute local directory that scopes permitted dataset reads and artifact writes.",
+          "isRequired": true,
+          "isSecret": false
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/any1tan/sav-dta-mcp-server",
+    "source": "github"
+  }
+}
