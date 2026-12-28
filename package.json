@@ -11,7 +11,8 @@
   },
   "bin": {
     "sav-dta": "./bin/sav-dta.mjs",
-    "sav-dta-mcp": "./bin/sav-dta-mcp.mjs"
+    "sav-dta-mcp": "./bin/sav-dta-mcp.mjs",
+    "sav-dta-mcp-server": "./bin/sav-dta-mcp.mjs"
   },
   "scripts": {
     "test": "node --test tests/*.test.mjs"
@@ -21,6 +22,7 @@
     "src/*.mjs",
     "samples/*",
     "server.json",
+    "glama.json",
     "SKILL.md",
     "README.md",
     "LICENSE"
