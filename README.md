@@ -4,6 +4,16 @@ Zero-runtime-dependency Node.js tools for local SPSS `.sav` and Stata `.dta` sur
 
 **Local by design:** files are read only inside `MCP_WORKSPACE_ROOT` (or the CLI's `--workspace`). The package does not upload datasets or make network calls. The HTTP MCP mode binds to loopback by default.
 
+## Open-Core (MIT Free) vs. StatClean Studio Pro (`$19` One-Time Instant ZIP)
+
+| Edition & Capability | Open-Core MIT (This Repo — `$0`) | [StatClean Studio Pro (`$19` One-Time ZIP)](https://ko-fi.com/s/d88c70e02a) |
+| --- | --- | --- |
+| Local SPSS `.sav` (`$FL2`) & Stata `.dta` (`114–118`) codebook inspector, redacted 100-row sample preview & wave schema diff (`CLI` + `stdio` MCP) | Included (`MIT`) | Included (`MIT`) |
+| Full SPSS `$FL2`/`$FL3` (`.zsav`), Stata `114–119` (`<stata_dta>` `<strls>`, `%td` dates, `.a`..`.z` missings) & Apache Parquet (`PAR1`) Offline HTML5 Viewer + formula-safe UTF-8-BOM Excel `.CSV`/`.JSONL` exporter + Chrome/Firefox MV3 | — | **Included in Instant `.ZIP`** |
+| Checkout & Terms | Free (`git clone`) | **[1-Click `$19` Instant Download](https://ko-fi.com/s/d88c70e02a)** (Card, Apple Pay & PayPal · No Subscription) |
+
+> **Direct `$19` Instant Checkout:** **[Download StatClean Studio Pro (`$19` One-Time `.ZIP`)](https://ko-fi.com/s/d88c70e02a)** — Offline SPSS `.sav`/`.zsav`, Stata `.dta` `114–119` & Parquet HTML5 Studio + Chrome/Firefox MV3 + CLI · All bundles: **[ko-fi.com/1tanany/shop](https://ko-fi.com/1tanany/shop)**
+
 ## Supported formats
 
 | Format | Supported | Notes |
